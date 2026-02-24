@@ -3,9 +3,41 @@
 @tailwind utilities;
 
 @layer base {
+
+    html,
     body {
         @apply font-sans;
         overflow-x: hidden;
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #0A1128 !important;
+        /* Forces the gap to match the Hero color */
+    }
+
+    /* GoHighLevel Container Breakout Hack */
+    #root {
+        width: 100vw !important;
+        min-height: 100vh !important;
+        position: relative !important;
+        left: 50% !important;
+        right: 50% !important;
+        margin-left: -50vw !important;
+        margin-right: -50vw !important;
+        overflow-x: hidden;
+    }
+
+    /* Reset GHL wrapper paddings to kill the top band */
+    .c-html,
+    .c-wrapper,
+    .hl_page-creator--section,
+    .hl_page-creator--row,
+    .hl_page-creator--column,
+    .container,
+    .section {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
     }
 }
 
