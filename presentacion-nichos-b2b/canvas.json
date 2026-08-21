@@ -1,0 +1,15 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html",         "x": 0,    "y": 0,   "w": 1280, "h": 720, "title": "01 · Portada" },
+    { "file": "Dolor.dc.html",        "x": 1380, "y": 0,   "w": 1280, "h": 720, "title": "02 · Speed-to-lead" },
+    { "file": "Mapa.dc.html",         "x": 2760, "y": 0,   "w": 1280, "h": 720, "title": "03 · Mapa de nichos" },
+    { "file": "Estetica.dc.html",     "x": 4140, "y": 0,   "w": 1280, "h": 720, "title": "04 · Medicina estética" },
+    { "file": "Inmobiliaria.dc.html", "x": 5520, "y": 0,   "w": 1280, "h": 720, "title": "05 · Inmobiliaria LATAM" },
+    { "file": "Solar.dc.html",        "x": 0,    "y": 880, "w": 1280, "h": 720, "title": "06 · Solar España" },
+    { "file": "Prioridad2.dc.html",   "x": 1380, "y": 880, "w": 1280, "h": 720, "title": "07 · Segunda ola" },
+    { "file": "Florida.dc.html",      "x": 2760, "y": 880, "w": 1280, "h": 720, "title": "08 · Florida hispana" },
+    { "file": "Plan.dc.html",         "x": 4140, "y": 880, "w": 1280, "h": 720, "title": "09 · Plan de ataque" },
+    { "file": "Metodo.dc.html",       "x": 5520, "y": 880, "w": 1280, "h": 720, "title": "10 · Metodología" }
+  ],
+  "launch": { "view": "canvas" }
+}
